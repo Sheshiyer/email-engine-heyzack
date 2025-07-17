@@ -1,0 +1,33 @@
+{
+  "name": "brevo-email-integration",
+  "version": "1.0.0",
+  "description": "Integration with Brevo API for email templates and sending",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node scripts/setup-templates.js",
+    "create-template": "node examples/create-template-example.js",
+    "send-email": "node examples/send-email-example.js",
+    "send-template": "node examples/send-template-email-example.js",
+    "send-smtp": "node examples/smtp-sender-example.js",
+    "contact-example": "node examples/contact-management-example.js",
+    "test": "mocha tests/*.test.js"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.0.3",
+    "nodemailer": "^6.9.1",
+    "sib-api-v3-sdk": "^8.5.0"
+  },
+  "devDependencies": {
+    "mocha": "^10.2.0"
+  },
+  "keywords": [
+    "brevo",
+    "email",
+    "api",
+    "templates",
+    "smtp"
+  ],
+  "author": "",
+  "license": "MIT"
+}

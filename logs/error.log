@@ -1,0 +1,149 @@
+[2025-07-14T07:57:45.780Z] [ERROR] API Error in createList
+{
+  error: {
+    message: 'Bad Request',
+    stack: 'Error: Bad Request\n' +
+      '    at Request.callback (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:688:13)\n' +
+      '    at /Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:891:18\n' +
+      '    at IncomingMessage.<anonymous> (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/parsers/json.js:17:7)\n' +
+      '    at IncomingMessage.emit (node:events:530:35)\n' +
+      '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+      '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+    statusCode: 400,
+    apiResponse: { code: 'missing_parameter', message: 'Folder id is missing' }
+  },
+  context: { name: 'Test List 1752479854754', folderId: null }
+}
+[2025-07-14T07:57:57.083Z] [ERROR] API Error in createTemplate
+{
+  error: {
+    message: 'Bad Request',
+    stack: 'Error: Bad Request\n' +
+      '    at Request.callback (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:688:13)\n' +
+      '    at /Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:891:18\n' +
+      '    at IncomingMessage.<anonymous> (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/parsers/json.js:17:7)\n' +
+      '    at IncomingMessage.emit (node:events:530:35)\n' +
+      '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+      '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+    statusCode: 400,
+    apiResponse: {
+      code: 'missing_parameter',
+      message: 'Sender details are missing'
+    }
+  },
+  context: {
+    templateName: 'Test Email Template',
+    subject: 'Test Email Subject',
+    htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-simple.html'
+  }
+}
+[2025-07-14T07:58:03.989Z] [ERROR] API Error in createTemplate
+{
+  error: {
+    message: 'Bad Request',
+    stack: 'Error: Bad Request\n' +
+      '    at Request.callback (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:688:13)\n' +
+      '    at /Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:891:18\n' +
+      '    at IncomingMessage.<anonymous> (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/parsers/json.js:17:7)\n' +
+      '    at IncomingMessage.emit (node:events:530:35)\n' +
+      '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+      '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+    statusCode: 400,
+    apiResponse: {
+      code: 'missing_parameter',
+      message: 'Sender details are missing'
+    }
+  },
+  context: {
+    templateName: 'Test Template',
+    subject: 'Test Subject',
+    htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-simple.html'
+  }
+}
+[2025-07-14T08:16:39.594Z] [ERROR] API Error in createTemplate
+{
+  error: {
+    message: 'Bad Request',
+    stack: 'Error: Bad Request\n' +
+      '    at Request.callback (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:688:13)\n' +
+      '    at /Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:891:18\n' +
+      '    at IncomingMessage.<anonymous> (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/parsers/json.js:17:7)\n' +
+      '    at IncomingMessage.emit (node:events:530:35)\n' +
+      '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+      '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+    statusCode: 400,
+    apiResponse: { code: 'missing_parameter', message: 'Template name is missing' }
+  },
+  context: {
+    templateName: 'Heyzack Customer Reminder',
+    subject: 'Your Smart Home Offer Expires Soon!',
+    htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html',
+    sender: { email: 'business@heyzack.io', name: 'Gary Abitbol' }
+  }
+}
+[2025-07-14T08:17:15.305Z] [ERROR] API Error in createTemplate
+{
+  error: {
+    message: 'Bad Request',
+    stack: 'Error: Bad Request\n' +
+      '    at Request.callback (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:688:13)\n' +
+      '    at /Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:891:18\n' +
+      '    at IncomingMessage.<anonymous> (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/parsers/json.js:17:7)\n' +
+      '    at IncomingMessage.emit (node:events:530:35)\n' +
+      '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+      '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+    statusCode: 400,
+    apiResponse: {
+      code: 'invalid_parameter',
+      message: 'Please remove any executable code from your HTML content.'
+    }
+  },
+  context: {
+    templateName: 'Heyzack Customer Reminder',
+    subject: 'Your Smart Home Offer Expires Soon!',
+    htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html',
+    sender: { email: 'business@heyzack.io', name: 'Gary Abitbol' }
+  }
+}
+[2025-07-14T09:33:11.102Z] [ERROR] API Error in sendEmailWithHtmlFile
+{
+  error: {
+    message: 'Bad Request',
+    stack: 'Error: Bad Request\n' +
+      '    at Request.callback (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:688:13)\n' +
+      '    at /Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/index.js:891:18\n' +
+      '    at IncomingMessage.<anonymous> (/Users/sheshnarayaniyer/2025/HeyZack/email/node_modules/superagent/lib/node/parsers/json.js:17:7)\n' +
+      '    at IncomingMessage.emit (node:events:530:35)\n' +
+      '    at endReadableNT (node:internal/streams/readable:1698:12)\n' +
+      '    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)',
+    statusCode: 400,
+    apiResponse: { code: 'missing_parameter', message: 'params is blank' }
+  },
+  context: {
+    to: [ { email: 'heyzackai@gmail.com', name: 'Animation Test User' } ],
+    subject: '🎬 CSS Animation Test - What Works in Gmail?'
+  }
+}
+[2025-07-14T09:49:35.838Z] [ERROR] API Error in sendEmailSMTP
+{
+  error: {
+    message: 'The "path" argument must be of type string or an instance of Buffer or URL. Received undefined',
+    stack: 'TypeError [ERR_INVALID_ARG_TYPE]: The "path" argument must be of type string or an instance of Buffer or URL. Received undefined\n' +
+      '    at Object.readFileSync (node:fs:440:14)\n' +
+      '    at Object.sendEmail (/Users/sheshnarayaniyer/2025/HeyZack/email/src/smtp-sender.js:56:26)\n' +
+      '    at sendVideoEmail ([eval]:17:39)\n' +
+      '    at [eval]:33:1\n' +
+      '    at runScriptInThisContext (node:internal/vm:209:10)\n' +
+      '    at node:internal/process/execution:449:12\n' +
+      '    at [eval]-wrapper:6:24\n' +
+      '    at runScriptInContext (node:internal/process/execution:447:60)\n' +
+      '    at evalFunction (node:internal/process/execution:87:30)\n' +
+      '    at evalScript (node:internal/process/execution:99:3)',
+    statusCode: 500,
+    apiResponse: null
+  },
+  context: {
+    to: 'heyzackai@gmail.com',
+    subject: '🎬 VIDEO EMAIL: Meet the Founder - Heyzack'
+  }
+}

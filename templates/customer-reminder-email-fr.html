@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ne manquez pas votre réduction de 30% | Heyzack</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #253C78;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    .logo {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .logo img {
+      max-width: 180px;
+      height: auto;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #253C78;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #253C78;
+    }
+    p {
+      margin-bottom: 20px;
+      font-size: 16px;
+      color: #253C78;
+    }
+    .highlight {
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 4px;
+      padding: 2px 5px;
+      color: #DA3987;
+      font-weight: 500;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 35px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(218, 57, 135, 0.2);
+    }
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      position: relative;
+      display: inline-block;
+    }
+    .hero h1:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, #DA3987, #253C78);
+      border-radius: 4px;
+    }
+    .hero p {
+      font-size: 18px;
+      font-weight: 500;
+    }
+    .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      margin: 35px 0;
+      padding: 30px 25px 15px;
+      background-color: #fcfcfc;
+      border-radius: 8px;
+    }
+    .benefit {
+      flex-basis: 48%;
+      margin-bottom: 15px;
+      padding-left: 36px;
+      padding-right: 10px;
+      position: relative;
+      font-weight: 500;
+      line-height: 1.4;
+      box-sizing: border-box;
+    }
+    .benefit:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      color: #DA3987;
+      font-weight: bold;
+      width: 24px;
+      height: 24px;
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      margin-right: 12px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #DA3987;
+      color: white !important;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-size: 16px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 8px rgba(218, 57, 135, 0.2);
+      letter-spacing: 0.5px;
+    }
+    .cta-button:hover {
+      background-color: #c62872;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(218, 57, 135, 0.3);
+    }
+    .cta-button:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 8px rgba(218, 57, 135, 0.2);
+    }
+    .countdown {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      margin: 30px auto;
+      max-width: 400px;
+      text-align: center;
+    }
+    .countdown-item {
+      background-color: #253C78;
+      color: white;
+      padding: 10px;
+      border-radius: 6px;
+      min-width: 70px;
+      position: relative;
+    }
+    .countdown-item:after {
+      content: ":";
+      position: absolute;
+      right: -10px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: #253C78;
+      font-size: 24px;
+      font-weight: bold;
+    }
+    .countdown-item:last-child:after {
+      content: "";
+    }
+    .countdown-number {
+      font-size: 28px;
+      font-weight: 700;
+      line-height: 1;
+    }
+    .countdown-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      opacity: 0.8;
+      margin-top: 5px;
+    }
+    .alert-banner {
+      background-color: rgba(218, 57, 135, 0.1);
+      border-left: 4px solid #DA3987;
+      padding: 15px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .footer {
+      margin-top: 50px;
+      padding-top: 30px;
+      border-top: 1px solid #eaeaea;
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+    .footer a {
+      color: #666;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+      color: #DA3987;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .social-icon {
+      display: inline-block;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #f5f5f5;
+      transition: all 0.2s ease;
+      padding: 5px;
+    }
+    .social-icon:hover {
+      background-color: #e0e0e0;
+      transform: translateY(-2px);
+    }
+    .social-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="https://framerusercontent.com/images/NDClOFAh4EAhCWlznhVatXdccqI.png?scale-down-to=512" alt="Heyzack Logo">
+    </div>
+
+    <div class="hero">
+      <h1>Dernier rappel : Votre offre expire bientôt</h1>
+      <p>Plus que <span class="highlight">48 heures</span> pour économiser 30%</p>
+    </div>
+    
+    <div class="alert-banner">
+      <p style="margin: 0; font-weight: 600;">Votre devis personnalisé de maison intelligente est sur le point d'expirer. Profitez de votre réduction de 30% avant qu'il ne soit trop tard !</p>
+    </div>
+    
+    <p>Bonjour Michael,</p>
+    
+    <p>Ceci est un rappel amical que votre offre exclusive Heyzack (30% DE RÉDUCTION + installation GRATUITE) expire dans <strong><span id="hours-text">48 heures</span></strong>.</p>
+    
+    <div class="countdown">
+      <div class="countdown-item">
+        <div id="hours" class="countdown-number">--</div>
+        <div class="countdown-label">heures</div>
+      </div>
+      <div class="countdown-item">
+        <div id="minutes" class="countdown-number">--</div>
+        <div class="countdown-label">minutes</div>
+      </div>
+      <div class="countdown-item">
+        <div id="seconds" class="countdown-number">--</div>
+        <div class="countdown-label">secondes</div>
+      </div>
+    </div>
+    
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        // Set a random hour under 48 (between 12 and 47 for realism)
+        const randomHours = Math.floor(Math.random() * 36) + 12;
+        const randomMinutes = Math.floor(Math.random() * 60);
+        const randomSeconds = Math.floor(Math.random() * 60);
+        
+        // Calculate total seconds for countdown
+        let totalSeconds = randomHours * 3600 + randomMinutes * 60 + randomSeconds;
+        
+        // Update the countdown every second
+        const countdownTimer = setInterval(function() {
+          // Calculate hours, minutes, seconds
+          const hours = Math.floor(totalSeconds / 3600);
+          const minutes = Math.floor((totalSeconds % 3600) / 60);
+          const seconds = totalSeconds % 60;
+          
+          // Display the time
+          document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+          document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+          document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+          
+          // Update the text in the paragraph with the new hours
+          if (hours === 1) {
+            // Handle singular case
+            document.getElementById('hours-text').textContent = '1 heure';
+          } else {
+            document.getElementById('hours-text').textContent = hours + ' heures';
+          }
+          
+          // Decrease total seconds
+          totalSeconds--;
+          
+          // If countdown is over, stop the timer
+          if (totalSeconds < 0) {
+            clearInterval(countdownTimer);
+            document.getElementById('hours').textContent = '00';
+            document.getElementById('minutes').textContent = '00';
+            document.getElementById('seconds').textContent = '00';
+            document.getElementById('hours-text').textContent = '0 heure';
+          }
+        }, 1000);
+        
+        // Initially display the random time
+        document.getElementById('hours').textContent = randomHours.toString().padStart(2, '0');
+        document.getElementById('minutes').textContent = randomMinutes.toString().padStart(2, '0');
+        document.getElementById('seconds').textContent = randomSeconds.toString().padStart(2, '0');
+        
+        // Update the initial text
+        document.getElementById('hours-text').textContent = randomHours === 1 ? '1 heure' : randomHours + ' heures';
+      });
+    </script>
+    
+    <p>Après avoir examiné votre devis, nous avons confirmé que vous êtes éligible à notre programme d'adoption anticipée avec ces avantages exclusifs :</p>
+    
+    <div class="benefits">
+      <div class="benefit"><strong>275€ d'économies</strong> avec votre réduction de 30%</div>
+      <div class="benefit"><strong>Installation professionnelle GRATUITE</strong> (valeur de 350€)</div>
+      <div class="benefit"><strong>Livraison prioritaire</strong> avant la sortie générale</div>
+      <div class="benefit"><strong>Support premium à vie</strong> avec ligne directe</div>
+    </div>
+    
+    <p style="text-align: center; font-weight: bold; color: #253C78;">Il ne reste que 167 places sur 1 000 pour les adoptants précoces. Une fois parties, cette offre ne reviendra pas.</p>
+    
+    <div style="text-align: center; margin: 40px 0;">
+      <a href="https://www.heyzack.com/checkout?offer=30OFF-INSTALLATION-FREE" class="cta-button">SÉCURISEZ VOTRE RÉDUCTION MAINTENANT</a>
+      <p style="font-size: 14px; margin-top: 12px; color: #253C78;">Seulement 99€ d'acompte pour garantir tous les avantages</p>
+      <div style="margin-top: 20px; font-size: 13px; color: #555;">Garantie satisfaction totale • Retours gratuits • Annulez à tout moment</div>
+    </div>
+    
+    <p>Des questions avant de vous engager ? Répondez directement à cet email ou appelez-nous au <strong>+33 1 23 45 67 89</strong>. Nous sommes là pour vous aider !</p>
+    
+    <p>Pour votre maison plus intelligente,</p>
+    <p><strong>Ana Rodriguez</strong><br>Consultante Maison Intelligente<br>Heyzack</p>
+    
+    <div class="footer">
+      <div class="social-icons">
+        <a href="https://linkedin.com/company/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+        <a href="https://twitter.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.instagram.com/heyzack.ai/" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+        <a href="https://youtube.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+      </div>
+      <p style="margin-bottom: 5px;">© 2025 AX Tech. Tous droits réservés.</p>
+      <p style="margin-bottom: 15px;">Vous recevez cet email car vous avez demandé un devis de maison intelligente.</p>
+      <p><a href="#">Se désabonner</a> | <a href="#">Politique de confidentialité</a> | <a href="#">Conditions d'utilisation</a></p>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,645 @@
+[2025-07-14T07:57:34.754Z] [INFO] Creating list: Test List 1752479854754
+[2025-07-14T07:57:37.081Z] [INFO] Retrying after error (attempt 1/3)
+{ error: 'Bad Request', delay: 300 }
+[2025-07-14T07:57:38.124Z] [INFO] Retrying after error (attempt 2/3)
+{ error: 'Bad Request', delay: 600 }
+[2025-07-14T07:57:39.700Z] [INFO] Retrying after error (attempt 3/3)
+{ error: 'Bad Request', delay: 1200 }
+[2025-07-14T07:57:44.778Z] [INFO] Creating contact: test-1752479854659@example.com
+{ listIds: [] }
+[2025-07-14T07:57:46.179Z] [INFO] Contact created successfully: test-1752479854659@example.com
+[2025-07-14T07:57:46.180Z] [INFO] Getting contact: test-1752479854659@example.com
+[2025-07-14T07:57:47.572Z] [INFO] Retrieved contact: test-1752479854659@example.com
+[2025-07-14T07:57:47.573Z] [INFO] Updating contact: test-1752479854659@example.com
+{ attributes: { FIRSTNAME: 'Updated', LASTNAME: 'Name' } }
+[2025-07-14T07:57:48.613Z] [INFO] Contact updated successfully: test-1752479854659@example.com
+[2025-07-14T07:57:48.615Z] [INFO] Getting all lists
+[2025-07-14T07:57:50.186Z] [INFO] Retrieved 5 lists
+[2025-07-14T07:57:50.187Z] [INFO] Deleting contact: test-1752479854659@example.com
+[2025-07-14T07:57:50.969Z] [INFO] Contact deleted successfully: test-1752479854659@example.com
+[2025-07-14T07:57:50.970Z] [INFO] Creating template: Test Email Template
+{
+  subject: 'Test Email Subject',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-simple.html'
+}
+[2025-07-14T07:57:51.919Z] [INFO] Retrying after error (attempt 1/3)
+{ error: 'Bad Request', delay: 300 }
+[2025-07-14T07:57:53.330Z] [INFO] Retrying after error (attempt 2/3)
+{ error: 'Bad Request', delay: 600 }
+[2025-07-14T07:57:54.922Z] [INFO] Retrying after error (attempt 3/3)
+{ error: 'Bad Request', delay: 1200 }
+[2025-07-14T07:57:57.086Z] [INFO] Sending email with HTML file
+{
+  to: [ 'test@example.com' ],
+  subject: 'Test Email with HTML File',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-simple.html'
+}
+[2025-07-14T07:57:58.141Z] [INFO] Email sent successfully
+{
+  messageId: '<202507140757.42264724367@smtp-relay.mailin.fr>',
+  recipients: [ 'test@example.com' ]
+}
+[2025-07-14T07:57:58.143Z] [INFO] Creating template: Test Template
+{
+  subject: 'Test Subject',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-simple.html'
+}
+[2025-07-14T07:57:59.141Z] [INFO] Retrying after error (attempt 1/3)
+{ error: 'Bad Request', delay: 300 }
+[2025-07-14T07:58:00.149Z] [INFO] Retrying after error (attempt 2/3)
+{ error: 'Bad Request', delay: 600 }
+[2025-07-14T07:58:01.788Z] [INFO] Retrying after error (attempt 3/3)
+{ error: 'Bad Request', delay: 1200 }
+[2025-07-14T07:58:03.991Z] [INFO] Getting all templates
+[2025-07-14T07:58:04.874Z] [INFO] Retrieved 50 templates
+[2025-07-14T08:15:38.941Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: 'Your Smart Home Offer Expires Soon',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html'
+}
+[2025-07-14T08:15:40.092Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<423009cd-eb29-08b8-1e14-56aa526de342@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T08:16:19.383Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: 'Your Smart Home Estimate is Ready!',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-estimate-offer.html'
+}
+[2025-07-14T08:16:20.764Z] [INFO] Email sent successfully
+{
+  messageId: '<202507140816.13589441450@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T08:16:31.789Z] [INFO] Creating template: Heyzack Customer Reminder
+{
+  subject: 'Your Smart Home Offer Expires Soon!',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html'
+}
+[2025-07-14T08:16:33.580Z] [INFO] Retrying after error (attempt 1/3)
+{ error: 'Bad Request', delay: 300 }
+[2025-07-14T08:16:34.972Z] [INFO] Retrying after error (attempt 2/3)
+{ error: 'Bad Request', delay: 600 }
+[2025-07-14T08:16:36.717Z] [INFO] Retrying after error (attempt 3/3)
+{ error: 'Bad Request', delay: 1200 }
+[2025-07-14T08:17:08.409Z] [INFO] Creating template: Heyzack Customer Reminder
+{
+  subject: 'Your Smart Home Offer Expires Soon!',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html'
+}
+[2025-07-14T08:17:09.571Z] [INFO] Retrying after error (attempt 1/3)
+{ error: 'Bad Request', delay: 300 }
+[2025-07-14T08:17:11.116Z] [INFO] Retrying after error (attempt 2/3)
+{ error: 'Bad Request', delay: 600 }
+[2025-07-14T08:17:12.795Z] [INFO] Retrying after error (attempt 3/3)
+{ error: 'Bad Request', delay: 1200 }
+[2025-07-14T08:24:17.770Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:26:26.743Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:27:38.578Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:29:17.568Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:30:33.800Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: 'Your Smart Home Offer Expires Soon',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html'
+}
+[2025-07-14T08:30:33.813Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:30:34.588Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<0c3532fb-6596-ab3b-5f96-fe70e6b1d72b@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T08:30:41.678Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: 'Your Smart Home Estimate is Ready!',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-estimate-offer.html'
+}
+[2025-07-14T08:30:41.697Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (90 open, 86 close)',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:30:43.259Z] [INFO] Email sent successfully
+{
+  messageId: '<202507140830.60509060858@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T08:57:37.581Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (90 open, 86 close)',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:37.611Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:37.624Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:37.636Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: 'TEST: Your Personalized Smart Home Estimate (Gmail Optimized)',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-estimate-offer.html'
+}
+[2025-07-14T08:57:37.638Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (90 open, 86 close)',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:38.762Z] [INFO] Email sent successfully
+{
+  messageId: '<202507140857.17077574317@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T08:57:40.765Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: 'TEST: Final Reminder - Gmail Rendering Test',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html'
+}
+[2025-07-14T08:57:40.770Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:41.522Z] [INFO] Email sent successfully
+{
+  messageId: '<202507140857.57478338291@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T08:57:43.523Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: 'TEST: Smart Home Automation - Gmail Optimized',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-simple.html'
+}
+[2025-07-14T08:57:43.528Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:44.362Z] [INFO] Email sent successfully
+{
+  messageId: '<202507140857.29075770549@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T08:57:46.364Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '[SMTP] TEST: Your Personalized Smart Home Estimate (Gmail Optimized)',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-estimate-offer.html'
+}
+[2025-07-14T08:57:46.373Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (90 open, 86 close)',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:47.269Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<16f3850e-b25a-595e-d855-d472b42a3641@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T08:57:49.273Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '[SMTP] TEST: Final Reminder - Gmail Rendering Test',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-reminder-email.html'
+}
+[2025-07-14T08:57:49.289Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:50.323Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<b079829f-eabc-59c3-3fc1-d27f9e1ada32@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T08:57:52.326Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '[SMTP] TEST: Smart Home Automation - Gmail Optimized',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/customer-simple.html'
+}
+[2025-07-14T08:57:52.339Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T08:57:52.891Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<ee9e124e-b870-0a30-569e-a2b13a70b76a@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T09:24:39.726Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T09:25:53.060Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T09:26:05.741Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '✅ FINAL TEST: JavaScript → Static HTML (Countdown Working!)',
+  htmlFilePath: 'templates/customer-reminder-email.html'
+}
+[2025-07-14T09:26:05.756Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (64 open, 60 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T09:26:06.870Z] [INFO] Email sent successfully
+{
+  messageId: '<202507140926.53037639727@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T09:33:04.460Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '🎬 CSS Animation Test - What Works in Gmail?',
+  htmlFilePath: 'templates/css-animation-test.html'
+}
+[2025-07-14T09:33:04.474Z] [INFO] HTML validation warnings
+{
+  warnings: [ 'Potential unclosed tags detected (82 open, 79 close)' ]
+}
+[2025-07-14T09:33:05.757Z] [INFO] Retrying after error (attempt 1/3)
+{ error: 'Bad Request', delay: 300 }
+[2025-07-14T09:33:07.224Z] [INFO] Retrying after error (attempt 2/3)
+{ error: 'Bad Request', delay: 600 }
+[2025-07-14T09:33:08.877Z] [INFO] Retrying after error (attempt 3/3)
+{ error: 'Bad Request', delay: 1200 }
+[2025-07-14T09:33:24.658Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '🎬 CSS Animation Test - What Works in Gmail?',
+  htmlFilePath: 'templates/css-animation-test.html'
+}
+[2025-07-14T09:33:24.670Z] [INFO] HTML validation warnings
+{
+  warnings: [ 'Potential unclosed tags detected (82 open, 79 close)' ]
+}
+[2025-07-14T09:33:25.640Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<fec6c94d-dfa2-3c8f-498d-b1b72510d378@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T09:36:38.210Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '🎬 ANIMATED: CSS Countdown with Pulse Effects!',
+  htmlFilePath: 'templates/customer-reminder-email.html'
+}
+[2025-07-14T09:36:38.223Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (67 open, 61 close)',
+    'Found 1 <script> element(s) - these may not work in email clients',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T09:36:39.421Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<11c30574-27c9-cf82-3260-bfaf5cfb20bb@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T09:49:35.837Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '🎬 VIDEO EMAIL: Meet the Founder - Heyzack',
+  htmlFilePath: undefined
+}
+[2025-07-14T09:50:13.566Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '🎬 VIDEO EMAIL: Meet the Founder - Heyzack',
+  htmlFilePath: undefined
+}
+[2025-07-14T09:50:13.579Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (55 open, 40 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T09:50:14.719Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<d3632887-bd0c-cd18-9c7d-91270f95909a@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T11:01:41.964Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '🎬 Meet the Founder - Personal Message from Heyzack',
+  htmlFilePath: undefined
+}
+[2025-07-14T11:01:41.982Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (54 open, 40 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T11:01:43.059Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<90338701-1bbe-6323-0580-1e64171eb38b@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T11:03:15.636Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '🎬 Your Smart Home Estimate + Personal Message from Our Founder',
+  htmlFilePath: undefined
+}
+[2025-07-14T11:03:15.653Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (103 open, 94 close)',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T11:03:16.752Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<29536abb-abc3-27a4-3ea2-1e90f0442315@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T11:07:04.610Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '🎬 YouTube Video Email - Founder Introduction (Fixed!)',
+  htmlFilePath: undefined
+}
+[2025-07-14T11:07:04.675Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (55 open, 41 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T11:07:05.555Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<56bdc297-b7aa-f55c-8d4f-2240c3f53140@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T11:07:18.321Z] [INFO] Sending email via SMTP
+{
+  to: 'heyzackai@gmail.com',
+  subject: '💰 Your Smart Home Estimate + Founder Video (YouTube Fixed!)',
+  htmlFilePath: undefined
+}
+[2025-07-14T11:07:18.339Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (106 open, 96 close)',
+    'CSS positioning found - may not work consistently in email clients',
+    'External stylesheet found - inline styles recommended for email'
+  ]
+}
+[2025-07-14T11:07:19.148Z] [INFO] Email sent successfully via SMTP
+{
+  messageId: '<863a0818-4f33-1d66-078a-e043ca041dc0@heyzack.io>',
+  recipients: 'heyzackai@gmail.com'
+}
+[2025-07-14T11:13:05.912Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[TEST] Exclusive Partner Offer - Loxone Integration',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/loxone-partners-offer.html'
+}
+[2025-07-14T11:13:05.935Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (74 open, 64 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T11:13:07.015Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141113.54989847565@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T11:15:25.000Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[TEST] Exclusive Partner Offer - Loxone Integration',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/loxone-partners-offer.html'
+}
+[2025-07-14T11:15:25.028Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (96 open, 80 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T11:15:26.159Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141115.64946344072@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T11:22:00.311Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[TEST] Exclusive Partner Offer - Loxone Integration',
+  htmlFilePath: '/Users/sheshnarayaniyer/2025/HeyZack/email/templates/loxone-partners-offer.html'
+}
+[2025-07-14T11:22:00.334Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (89 open, 75 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T11:22:01.125Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141122.98454489763@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T11:38:16.092Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[TEST] Personalized Founder Video - HeyGen Integration',
+  htmlFilePath: 'templates/heygen-founder-video-test.html'
+}
+[2025-07-14T11:38:16.107Z] [INFO] HTML validation warnings
+{
+  warnings: [ 'Potential unclosed tags detected (83 open, 58 close)' ]
+}
+[2025-07-14T11:38:17.218Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141138.75575565894@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T11:55:24.729Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[TEST] Personalized Founder Video - New English Voice (99e0905aebd047e8911ecd325b928555)',
+  htmlFilePath: 'templates/heygen-founder-video-test.html'
+}
+[2025-07-14T11:55:24.747Z] [INFO] HTML validation warnings
+{
+  warnings: [ 'Potential unclosed tags detected (83 open, 58 close)' ]
+}
+[2025-07-14T11:55:25.752Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141155.33263985399@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T12:00:19.310Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[EXCLUSIVE] Loxone Partnership Opportunity - Personal Message from Founder',
+  htmlFilePath: 'templates/loxone-partners-offer.html'
+}
+[2025-07-14T12:00:19.331Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (89 open, 75 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T12:00:20.478Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141200.38680480394@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T12:14:04.105Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[EXCLUSIVE] Loxone Partnership Opportunity - Personal Message from Founder',
+  htmlFilePath: 'templates/loxone-partners-offer.html'
+}
+[2025-07-14T12:14:04.127Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (89 open, 75 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T12:14:05.272Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141214.96969166877@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}
+[2025-07-14T12:17:45.874Z] [INFO] Sending email with HTML file
+{
+  to: [ 'heyzackai@gmail.com' ],
+  subject: '[EXCLUSIVE] Smart Home Partnership Opportunity - Personal Video from Gary',
+  htmlFilePath: 'templates/loxone-partners-offer.html'
+}
+[2025-07-14T12:17:45.898Z] [INFO] HTML validation warnings
+{
+  warnings: [
+    'Potential unclosed tags detected (95 open, 81 close)',
+    'Media queries found in CSS - limited support in email clients',
+    'CSS positioning found - may not work consistently in email clients'
+  ]
+}
+[2025-07-14T12:17:46.663Z] [INFO] Email sent successfully
+{
+  messageId: '<202507141217.55019534126@smtp-relay.mailin.fr>',
+  recipients: [ 'heyzackai@gmail.com' ]
+}

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Votre devis personnalisé de maison intelligente | Heyzack</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #253C78;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    .logo {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .logo img {
+      max-width: 180px;
+      height: auto;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #253C78;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #253C78;
+    }
+    p {
+      margin-bottom: 20px;
+      font-size: 16px;
+      color: #253C78;
+    }
+    .highlight {
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 4px;
+      padding: 2px 5px;
+      color: #DA3987;
+      font-weight: 500;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 35px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(218, 57, 135, 0.2);
+    }
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      position: relative;
+      display: inline-block;
+    }
+    .hero h1:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, #DA3987, #253C78);
+      border-radius: 4px;
+    }
+    .hero p {
+      font-size: 18px;
+      font-weight: 500;
+    }
+    .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      margin: 35px 0;
+      padding: 30px 25px 15px;
+      background-color: #fcfcfc;
+      border-radius: 8px;
+    }
+    .benefit {
+      flex-basis: 48%;
+      margin-bottom: 15px;
+      padding-left: 36px;
+      padding-right: 10px;
+      position: relative;
+      font-weight: 500;
+      line-height: 1.4;
+      box-sizing: border-box;
+    }
+    .benefit:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      color: #DA3987;
+      font-weight: bold;
+      width: 24px;
+      height: 24px;
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      margin-right: 12px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #DA3987;
+      color: white !important;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-size: 16px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 8px rgba(218, 57, 135, 0.2);
+      letter-spacing: 0.5px;
+    }
+    .cta-button:hover {
+      background-color: #c62872;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(218, 57, 135, 0.3);
+    }
+    .cta-button:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 8px rgba(218, 57, 135, 0.2);
+    }
+    .estimate-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 30px 0;
+      background-color: #fcfcfc;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .estimate-table th {
+      background-color: #253C78;
+      color: white;
+      text-align: left;
+      padding: 12px 15px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .estimate-table td {
+      padding: 12px 15px;
+      border-top: 1px solid #eaeaea;
+      font-size: 15px;
+    }
+    .estimate-table tr:last-child {
+      font-weight: 700;
+      background-color: #f0f0f0;
+    }
+    .estimate-table .item-description {
+      font-size: 13px;
+      color: #666;
+      margin-top: 5px;
+    }
+    .savings-card {
+      background-color: #e9f7ef;
+      border-left: 4px solid #27ae60;
+      padding: 15px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .savings-title {
+      color: #27ae60;
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+    .footer {
+      margin-top: 50px;
+      padding-top: 30px;
+      border-top: 1px solid #eaeaea;
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+    .footer a {
+      color: #666;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+      color: #DA3987;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .social-icon {
+      display: inline-block;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #f5f5f5;
+      transition: all 0.2s ease;
+      padding: 5px;
+    }
+    .social-icon:hover {
+      background-color: #e0e0e0;
+      transform: translateY(-2px);
+    }
+    .social-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="https://framerusercontent.com/images/NDClOFAh4EAhCWlznhVatXdccqI.png?scale-down-to=512" alt="Heyzack Logo">
+    </div>
+
+    <div class="hero">
+      <h1>Votre devis de maison intelligente personnalisé</h1>
+      <p>Forfait d'automatisation complet avec <span class="highlight">30% DE RÉDUCTION + Installation gratuite</span></p>
+    </div>
+    
+    <p>Bonjour Michael,</p>
+    
+    <p>Merci pour votre intérêt à transformer votre maison avec l'automatisation propulsée par l'IA de Heyzack. Selon les détails que vous avez fournis, nous avons préparé un devis personnalisé pour votre appartement de 3 chambres :</p>
+    
+    <table class="estimate-table">
+      <thead>
+        <tr>
+          <th>Article</th>
+          <th style="text-align: right">Prix</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            Heyzack Core Hub
+            <div class="item-description">Unité centrale de contrôle alimentée par l'IA</div>
+          </td>
+          <td style="text-align: right">299€</td>
+        </tr>
+        <tr>
+          <td>
+            Thermostat intelligent (2)
+            <div class="item-description">Contrôle climatique multi-zones</div>
+          </td>
+          <td style="text-align: right">179€</td>
+        </tr>
+        <tr>
+          <td>
+            Contrôles d'éclairage intelligent (8)
+            <div class="item-description">Réglables avec détection de mouvement</div>
+          </td>
+          <td style="text-align: right">240€</td>
+        </tr>
+        <tr>
+          <td>
+            Pack de capteurs de sécurité
+            <div class="item-description">Capteurs d'entrée, de mouvement et environnementaux</div>
+          </td>
+          <td style="text-align: right">199€</td>
+        </tr>
+        <tr>
+          <td>
+            Installation professionnelle
+            <div class="item-description">Installation, configuration et formation</div>
+          </td>
+          <td style="text-align: right"><s>350€</s> GRATUIT</td>
+        </tr>
+        <tr>
+          <td>Sous-total</td>
+          <td style="text-align: right">917€</td>
+        </tr>
+        <tr>
+          <td>30% de réduction précommande</td>
+          <td style="text-align: right">-275€</td>
+        </tr>
+        <tr>
+          <td>Votre prix</td>
+          <td style="text-align: right">642€</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="savings-card">
+      <h3 class="savings-title">Économies annuelles projetées</h3>
+      <p style="margin: 0;">Selon votre consommation d'énergie, nous estimons des économies annuelles de <strong>320€-420€</strong> avec le système Heyzack.</p>
+    </div>
+    
+    <p>Votre forfait comprend tout ce dont vous avez besoin pour transformer votre maison :</p>
+    
+    <div class="benefits">
+      <div class="benefit"><strong>Contrôle complet</strong> depuis votre smartphone ou par commande vocale</div>
+      <div class="benefit"><strong>Apprentissage adaptatif</strong> pour automatiser vos routines</div>
+      <div class="benefit"><strong>Suivi énergétique</strong> avec optimisation par IA</div>
+      <div class="benefit"><strong>Garantie de 3 ans</strong> avec support premium</div>
+    </div>
+    
+    <p style="text-align: center; font-weight: bold; color: #253C78;">Cette offre spéciale de précommande n'est disponible que pour une durée limitée, avec seulement 273 places restantes à ce prix.</p>
+    
+    <div style="text-align: center; margin: 40px 0;">
+      <a href="https://www.heyzack.com/checkout" class="cta-button">SÉCURISEZ VOTRE PRÉCOMMANDE</a>
+      <p style="font-size: 14px; margin-top: 12px; color: #253C78;">Seulement 99€ d'acompte requis aujourd'hui</p>
+      <div style="margin-top: 20px; font-size: 13px; color: #555;">Garantie satisfaction complète • Retours gratuits sous 30 jours</div>
+    </div>
+    
+    <p style="margin-top: 30px;">Vous avez des questions sur votre devis ? <a href="mailto:sales@heyzack.com" style="color: #DA3987; font-weight: 500; text-decoration: none;">Répondez directement</a> ou appelez le <strong>+33 1 23 45 67 89</strong> pour parler avec un consultant en maison intelligente.</p>
+    
+    <p style="margin-top: 30px;">Pour une maison plus intelligente,</p>
+    <p><strong>Ana Rodriguez</strong><br>Consultante Maison Intelligente<br>Heyzack</p>
+    
+    <div class="footer">
+      <div class="social-icons">
+        <a href="https://linkedin.com/company/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+        <a href="https://twitter.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.instagram.com/heyzack.ai/" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+        <a href="https://youtube.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+      </div>
+      <p style="margin-bottom: 5px;">© 2025 AX Tech. Tous droits réservés.</p>
+      <p style="margin-bottom: 15px;">Vous recevez cet email car vous avez demandé un devis de maison intelligente.</p>
+      <p><a href="#">Se désabonner</a> | <a href="#">Politique de confidentialité</a> | <a href="#">Conditions d'utilisation</a></p>
+    </div>
+  </div>
+</body>
+</html>

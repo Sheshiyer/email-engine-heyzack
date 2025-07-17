@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Personalized Smart Home Estimate | Heyzack</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+      color: #253C78;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    }
+    .logo {
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .logo img {
+      max-width: 180px;
+      height: auto;
+    }
+    h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #253C78;
+    }
+    h2 {
+      font-size: 22px;
+      font-weight: 600;
+      margin-top: 30px;
+      margin-bottom: 15px;
+      color: #253C78;
+    }
+    p {
+      margin-bottom: 20px;
+      font-size: 16px;
+      color: #253C78;
+    }
+    .highlight {
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 4px;
+      padding: 2px 5px;
+      color: #DA3987;
+      font-weight: 500;
+    }
+    .hero {
+      text-align: center;
+      margin-bottom: 35px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(218, 57, 135, 0.2);
+    }
+    .hero h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      position: relative;
+      display: inline-block;
+    }
+    .hero h1:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, #DA3987, #253C78);
+      border-radius: 4px;
+    }
+    .hero p {
+      font-size: 18px;
+      font-weight: 500;
+    }
+    .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      margin: 35px 0;
+      padding: 30px 25px 15px;
+      background-color: #fcfcfc;
+      border-radius: 8px;
+    }
+    .benefit {
+      flex-basis: 48%;
+      margin-bottom: 15px;
+      padding-left: 36px;
+      padding-right: 10px;
+      position: relative;
+      font-weight: 500;
+      line-height: 1.4;
+      box-sizing: border-box;
+    }
+    .benefit:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      color: #DA3987;
+      font-weight: bold;
+      width: 24px;
+      height: 24px;
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      margin-right: 12px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #DA3987;
+      color: white !important;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 14px 32px;
+      border-radius: 30px;
+      font-size: 16px;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 8px rgba(218, 57, 135, 0.2);
+      letter-spacing: 0.5px;
+    }
+    .cta-button:hover {
+      background-color: #c62872;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 12px rgba(218, 57, 135, 0.3);
+    }
+    .cta-button:active {
+      transform: translateY(0);
+      box-shadow: 0 4px 8px rgba(218, 57, 135, 0.2);
+    }
+    .estimate-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 30px 0;
+      background-color: #fcfcfc;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+    .estimate-table th {
+      background-color: #253C78;
+      color: white;
+      text-align: left;
+      padding: 12px 15px;
+      font-weight: 600;
+      font-size: 15px;
+    }
+    .estimate-table td {
+      padding: 12px 15px;
+      border-top: 1px solid #eaeaea;
+      font-size: 15px;
+    }
+    .estimate-table tr:last-child {
+      font-weight: 700;
+      background-color: #f0f0f0;
+    }
+    .estimate-table .item-description {
+      font-size: 13px;
+      color: #666;
+      margin-top: 5px;
+    }
+    .savings-card {
+      background-color: #e9f7ef;
+      border-left: 4px solid #27ae60;
+      padding: 15px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .savings-title {
+      color: #27ae60;
+      font-weight: 600;
+      margin: 0 0 10px;
+    }
+    .footer {
+      margin-top: 50px;
+      padding-top: 30px;
+      border-top: 1px solid #eaeaea;
+      text-align: center;
+      font-size: 14px;
+      color: #666;
+    }
+    .footer a {
+      color: #666;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+      color: #DA3987;
+    }
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .social-icon {
+      display: inline-block;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background-color: #f5f5f5;
+      transition: all 0.2s ease;
+      padding: 5px;
+    }
+    .social-icon:hover {
+      background-color: #e0e0e0;
+      transform: translateY(-2px);
+    }
+    .social-icon img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="logo">
+      <img src="https://framerusercontent.com/images/NDClOFAh4EAhCWlznhVatXdccqI.png?scale-down-to=512" alt="Heyzack Logo">
+    </div>
+
+    <div class="hero">
+      <h1>Your Personalized Smart Home Estimate</h1>
+      <p>Complete Automation Package with <span class="highlight">30% OFF + Free Installation</span></p>
+    </div>
+    
+    <p>Hello Michael,</p>
+    
+    <p>Thank you for your interest in transforming your home with Heyzack's AI-powered automation. Based on the details you provided, we've prepared a personalized estimate for your 3-bedroom apartment:</p>
+    
+    <table class="estimate-table">
+      <thead>
+        <tr>
+          <th>Item</th>
+          <th style="text-align: right">Price</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>
+            Heyzack Core Hub
+            <div class="item-description">AI-powered central control unit</div>
+          </td>
+          <td style="text-align: right">€299</td>
+        </tr>
+        <tr>
+          <td>
+            Smart Thermostat (2)
+            <div class="item-description">Multi-zone climate control</div>
+          </td>
+          <td style="text-align: right">€179</td>
+        </tr>
+        <tr>
+          <td>
+            Smart Light Controls (8)
+            <div class="item-description">Dimmable with motion sensing</div>
+          </td>
+          <td style="text-align: right">€240</td>
+        </tr>
+        <tr>
+          <td>
+            Security Sensors Package
+            <div class="item-description">Entry, motion, and environmental sensors</div>
+          </td>
+          <td style="text-align: right">€199</td>
+        </tr>
+        <tr>
+          <td>
+            Professional Installation
+            <div class="item-description">Setup, configuration, and training</div>
+          </td>
+          <td style="text-align: right"><s>€350</s> FREE</td>
+        </tr>
+        <tr>
+          <td>Subtotal</td>
+          <td style="text-align: right">€917</td>
+        </tr>
+        <tr>
+          <td>30% Pre-Order Discount</td>
+          <td style="text-align: right">-€275</td>
+        </tr>
+        <tr>
+          <td>Your Price</td>
+          <td style="text-align: right">€642</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="savings-card">
+      <h3 class="savings-title">Projected Annual Savings</h3>
+      <p style="margin: 0;">Based on your energy usage, we estimate yearly savings of <strong>€320-€420</strong> with the Heyzack system.</p>
+    </div>
+    
+    <p>Your package includes everything needed to transform your home:</p>
+    
+    <div class="benefits">
+      <div class="benefit"><strong>Complete control</strong> from your smartphone or voice</div>
+      <div class="benefit"><strong>Adaptive learning</strong> to automate your routines</div>
+      <div class="benefit"><strong>Energy monitoring</strong> with AI optimization</div>
+      <div class="benefit"><strong>3-year warranty</strong> with premium support</div>
+    </div>
+    
+    <!-- Founder Video Section -->
+    <div style="text-align: center; margin: 40px 0; padding: 30px; background: linear-gradient(135deg, #f8f9fa, #e9ecef); border-radius: 12px;">
+      <h2 style="color: #253C78; margin-bottom: 20px;">🎬 A Personal Message from Our Founder</h2>
+
+      <!-- YouTube Video Embed (Better Email Compatibility) -->
+      <a href="https://youtube.com/shorts/Z5GWXXvzTdg?feature=share" target="_blank" style="text-decoration: none; display: block;">
+        <div style="position: relative; display: inline-block; border-radius: 8px; overflow: hidden; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);">
+          <!-- YouTube Auto-Generated Thumbnail -->
+          <img src="https://img.youtube.com/vi/Z5GWXXvzTdg/maxresdefault.jpg"
+               alt="Click to watch founder's personal message on YouTube"
+               width="320" height="180"
+               style="display: block; border-radius: 8px; max-width: 100%; height: auto;">
+
+          <!-- YouTube Play Button -->
+          <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+                      width: 68px; height: 48px; background-color: rgba(255, 0, 0, 0.9);
+                      border-radius: 8px; display: flex; align-items: center; justify-content: center;">
+            <div style="width: 0; height: 0; border-left: 20px solid white;
+                        border-top: 12px solid transparent; border-bottom: 12px solid transparent;
+                        margin-left: 4px;"></div>
+          </div>
+
+          <!-- YouTube Badge -->
+          <div style="position: absolute; bottom: 8px; right: 8px; background-color: rgba(0, 0, 0, 0.8);
+                      color: white; padding: 4px 8px; border-radius: 4px; font-size: 12px; font-weight: bold;">
+            YouTube
+          </div>
+        </div>
+      </a>
+
+      <p style="margin-top: 15px; font-size: 14px; color: #666; font-style: italic;">
+        Learn why we're revolutionizing smart home automation
+      </p>
+
+      <p style="font-size: 14px; margin-top: 10px;">
+        <a href="https://youtube.com/shorts/Z5GWXXvzTdg?feature=share" target="_blank" style="color: #DA3987; font-weight: 500;">
+          🎬 Watch on YouTube →
+        </a>
+      </p>
+    </div>
+
+    <p style="text-align: center; font-weight: bold; color: #253C78;">This special pre-order offer is only available for a limited time, with just 273 spots remaining at this price.</p>
+
+    <div style="text-align: center; margin: 40px 0;">
+      <a href="https://www.heyzack.com/checkout" class="cta-button">SECURE YOUR PRE-ORDER</a>
+      <p style="font-size: 14px; margin-top: 12px; color: #253C78;">Only €99 deposit required today</p>
+      <div style="margin-top: 20px; font-size: 13px; color: #555;">Full satisfaction guarantee • Free returns within 30 days</div>
+    </div>
+    
+    <p style="margin-top: 30px;">Have questions about your estimate? <a href="mailto:sales@heyzack.com" style="color: #DA3987; font-weight: 500; text-decoration: none;">Reply directly</a> or call <strong>+1-555-123-4567</strong> to speak with a smart home consultant.</p>
+    
+    <p style="margin-top: 30px;">To your smarter home,</p>
+    <p><strong>Ana Rodriguez</strong><br>Smart Home Consultant<br>Heyzack</p>
+    
+    <div class="footer">
+      <div class="social-icons">
+        <a href="https://linkedin.com/company/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+        <a href="https://twitter.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.instagram.com/heyzack.ai/" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+        <a href="https://youtube.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+      </div>
+      <p style="margin-bottom: 5px;">© 2025 AX Tech. All rights reserved.</p>
+      <p style="margin-bottom: 15px;">You're receiving this email because you requested a smart home estimate.</p>
+      <p><a href="#">Unsubscribe</a> | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </div>
+</body>
+</html>

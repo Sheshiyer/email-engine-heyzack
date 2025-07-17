@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offre à durée limitée pour les partenaires domotiques</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #253C78;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      background-color: #ffffff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      border-radius: 8px;
+    }
+    .header {
+      text-align: center;
+      padding: 15px 0 25px;
+      border-bottom: 1px solid #f0f0f0;
+      margin-bottom: 25px;
+    }
+    .header img {
+      max-width: 180px;
+      height: auto;
+      filter: drop-shadow(0 2px 3px rgba(0,0,0,0.1));
+    }
+    .hero {
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .hero:after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 3px;
+      width: 80px;
+      background: linear-gradient(to right, #DA3987, #253C78);
+      border-radius: 3px;
+    }
+    .hero h1 {
+      margin: 0 0 15px;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 400;
+      letter-spacing: -0.2px;
+    }
+    .offer-box {
+      background-color: #ffffff;
+      border: 3px solid #DA3987;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+      margin: 35px 0;
+      box-shadow: 0 10px 20px rgba(218, 57, 135, 0.08);
+      position: relative;
+      overflow: hidden;
+    }
+    .offer-box:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100px;
+      height: 100px;
+      background: linear-gradient(135deg, rgba(218, 57, 135, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+      border-radius: 0 0 0 100%;
+      z-index: 0;
+    }
+    .offer-box h2 {
+      color: #DA3987;
+      margin-top: 0;
+      font-size: 24px;
+    }
+    .offer-badge {
+      background-color: #DA3987;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 15px;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      box-shadow: 0 3px 6px rgba(218, 57, 135, 0.2);
+    }
+    .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      margin: 35px 0;
+      padding: 30px 25px 15px;
+      background-color: #fcfcfc;
+      border-radius: 8px;
+    }
+    .benefit {
+      flex-basis: 48%;
+      margin-bottom: 15px;
+      padding-left: 36px;
+      padding-right: 10px;
+      position: relative;
+      font-weight: 500;
+      line-height: 1.4;
+      box-sizing: border-box;
+    }
+    .benefit:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      color: #DA3987;
+      font-weight: bold;
+      width: 24px;
+      height: 24px;
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      margin-right: 12px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #253C78;
+      color: white;
+      text-decoration: none;
+      padding: 18px 40px;
+      border-radius: 40px;
+      font-weight: bold;
+      font-size: 18px;
+      margin: 25px 0;
+      box-shadow: 0 5px 15px rgba(37, 60, 120, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      z-index: 1;
+    }
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 60, 120, 0.35);
+    }
+    .cta-button:active {
+      transform: translateY(0);
+      box-shadow: 0 5px 10px rgba(37, 60, 120, 0.3);
+    }
+    .footer {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 40px;
+      font-size: 13px;
+      color: #2E2D2C;
+    }
+    
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: #f5f5f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+    }
+    
+    .social-icon:hover {
+      background-color: #e5e5e5;
+    }
+    
+    .social-icon img {
+      width: 16px;
+      height: 16px;
+    }
+    
+    .footer a {
+      color: #253C78;
+      text-decoration: none;
+    }
+    
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .countdown {
+      font-size: 16px;
+      font-weight: bold;
+      color: #253C78;
+      margin: 20px 0;
+    }
+    @media (max-width: 600px) {
+      .benefit {
+        flex-basis: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="https://framerusercontent.com/images/NDClOFAh4EAhCWlznhVatXdccqI.png?scale-down-to=512" alt="Heyzack Logo" style="width: 180px; height: auto;">
+    </div>
+    
+    <div class="hero">
+      <h1 style="color: #253C78;">Offre Exclusive pour Partenaires</h1>
+      <p style="color: #253C78;">Transformez votre entreprise avec l'écosystème de maison intelligente propulsé par l'IA de Heyzack</p>
+    </div>
+    
+    <p>Cher Partenaire,</p>
+    
+    <p>Nous reconnaissons votre expertise en automatisation des bâtiments et souhaitons récompenser votre engagement envers l'innovation. C'est pourquoi nous vous proposons une opportunité exclusive de vous associer à Heyzack et d'accéder à notre écosystème de maison intelligente à la pointe de la technologie.</p>
+    
+    <div class="offer-box">
+      <div class="offer-badge">OFFRE À DURÉE LIMITÉE</div>
+      <h2>RÉSERVÉ AUX 100 PREMIERS PARTENAIRES</h2>
+      <p style="font-size: 20px; color: #253C78;"><strong>10% DE MARGE ADDITIONNELLE</strong> pour toute votre première année</p>
+      <p>En plus de nos marges partenaires déjà leaders sur le marché</p>
+      <div class="countdown">45 places restantes — Offre se termine le 30 juillet 2025</div>
+    </div>
+    
+    <p>En tant que professionnel reconnu dans l'industrie de l'automatisation, vous comprenez déjà la puissance des solutions intelligentes intégrées. Maintenant, combinez votre expertise avec l'écosystème piloté par l'IA de Heyzack pour :</p>
+    
+    <div class="benefits">
+      <div class="benefit"><strong>35% de marges</strong> avec seulement 10k€ d'engagement initial sur stock</div>
+      <div class="benefit">Intégration en 5 minutes avec <strong>tous les systèmes majeurs</strong> via notre API unifiée</div>
+      <div class="benefit">Programme de <strong>certification gratuit</strong> qui augmente le taux de conversion client de 27%</div>
+      <div class="benefit">Fonctionnalités premium qui vous rapportent <strong>+1 200€</strong> par projet</div>
+    </div>
+    
+    <p style="text-align: center; font-weight: bold; color: #253C78;">Contrairement aux partenariats traditionnels, Heyzack offre une garantie de stock permanent et un support vidéo gratuit qui permet à vos projets d'avancer sans interruption.</p>
+    
+    <div style="text-align: center; margin: 40px 0;">
+      <a href="https://www.heyzack.com/partners" class="cta-button">RÉCLAMEZ VOTRE BONUS DE 10% MAINTENANT</a>
+      <p style="font-size: 14px; margin-top: 12px; color: #253C78;">Réservez votre place avant que les 100 positions ne soient toutes prises</p>
+      <div style="margin-top: 20px; font-size: 13px; color: #555;">Aucune carte de crédit requise • Démarrez en quelques minutes • Annulez à tout moment</div>
+    </div>
+    
+    <p style="margin-top: 30px;">Des questions ? Notre équipe partenaire dédiée est prête à vous aider. <a href="mailto:partners@heyzack.com" style="color: #DA3987; font-weight: 500; text-decoration: none;">Répondez directement à cet e-mail</a> ou appelez-nous au <strong>+33 1 23 45 67 89</strong>.</p>
+    
+    <p style="margin-top: 30px;">À votre succès,</p>
+    <p><strong>L'Équipe Partenaires Heyzack</strong></p>
+    
+    <div class="footer">
+      <div class="social-icons">
+        <a href="https://linkedin.com/company/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+        <a href="https://twitter.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.instagram.com/heyzack.ai/" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+        <a href="https://youtube.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+      </div>
+      <p style="margin-bottom: 5px;">© 2025 AX Tech. Tous droits réservés.</p>
+      <p style="margin-bottom: 15px;">Vous recevez cet e-mail car vous êtes un professionnel enregistré en domotique.</p>
+      <p><a href="#">Se désabonner</a> | <a href="#">Politique de confidentialité</a> | <a href="#">Conditions d'utilisation</a></p>
+    </div>
+  </div>
+</body>
+</html>

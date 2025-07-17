@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dynamic Video Element Test</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f5f5f5;
+    }
+    
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+    }
+    
+    .video-countdown {
+      width: 100%;
+      max-width: 400px;
+      height: 100px;
+      margin: 20px auto;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎬 Video Element Dynamic Content Test</h1>
+    
+    <h2>Method 1: Video with Dynamic Poster</h2>
+    <video class="video-countdown" autoplay muted loop playsinline 
+           poster="https://your-server.com/api/countdown-image?hours=47&minutes=23">
+      <source src="https://your-server.com/api/countdown-video?hours=47&minutes=23" type="video/mp4">
+      <!-- Fallback for email clients that don't support video -->
+      <img src="https://your-server.com/api/countdown-image?hours=47&minutes=23" 
+           alt="47 hours 23 minutes remaining" 
+           width="400" height="100">
+    </video>
+    
+    <h2>Method 2: Video with Real-Time Server Generation</h2>
+    <video width="400" height="100" autoplay muted loop playsinline>
+      <source src="https://your-server.com/api/live-countdown.mp4?target=2025-01-20T10:00:00Z" type="video/mp4">
+      <img src="https://your-server.com/api/static-countdown.png?target=2025-01-20T10:00:00Z" 
+           alt="Countdown timer" width="400" height="100">
+    </video>
+    
+    <p><strong>How this works:</strong></p>
+    <ul>
+      <li>Server generates video/image with current countdown</li>
+      <li>Each email open fetches fresh content</li>
+      <li>Appears dynamic to the user</li>
+      <li>Works in email clients that support video</li>
+    </ul>
+    
+    <h2>Method 3: Animated GIF with Server Generation</h2>
+    <img src="https://your-server.com/api/animated-countdown.gif?target=2025-01-20T10:00:00Z&id={{email_id}}" 
+         alt="Animated countdown" width="400" height="100">
+    
+    <p><strong>Email Client Support:</strong></p>
+    <ul>
+      <li><strong>Apple Mail:</strong> ✅ Full video support</li>
+      <li><strong>Gmail (Web):</strong> ⚠️ Limited video, shows poster/fallback</li>
+      <li><strong>Gmail (Mobile):</strong> ⚠️ Usually shows fallback image</li>
+      <li><strong>Outlook:</strong> ❌ Shows fallback image only</li>
+    </ul>
+  </div>
+</body>
+</html>

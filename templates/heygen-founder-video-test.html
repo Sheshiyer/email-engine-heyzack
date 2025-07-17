@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Message from Gary - HeyZack Founder</title>
+  <style>
+    /* Email-safe CSS */
+    body { margin: 0; padding: 0; background-color: #f5f5f5; font-family: Arial, sans-serif; }
+    table { border-collapse: collapse; }
+    .container { max-width: 600px; margin: 0 auto; background-color: white; }
+    .header { background-color: #253C78; color: white; padding: 30px; text-align: center; }
+    .content { padding: 30px; }
+    .video-section { margin: 30px 0; text-align: center; }
+    .cta-button { background-color: #DA3987; color: white; padding: 15px 30px; text-decoration: none; border-radius: 25px; display: inline-block; font-weight: bold; }
+    .footer { background-color: #f8f9fa; padding: 20px; text-align: center; color: #666; font-size: 14px; }
+  </style>
+</head>
+<body>
+  
+  <!-- Email Container -->
+  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color: #f5f5f5;">
+    <tr>
+      <td style="padding: 20px 0;">
+        
+        <!-- Main Email Table -->
+        <table class="container" width="100%" cellpadding="0" cellspacing="0" border="0">
+          
+          <!-- Header -->
+          <tr>
+            <td class="header">
+              <h1 style="margin: 0; font-size: 28px; font-weight: bold;">
+                🏠 HeyZack Smart Home Solutions
+              </h1>
+              <p style="margin: 10px 0 0 0; font-size: 16px; opacity: 0.9;">
+                Revolutionizing Smart Home Automation
+              </p>
+            </td>
+          </tr>
+          
+          <!-- Main Content -->
+          <tr>
+            <td class="content">
+              
+              <!-- Greeting -->
+              <h2 style="color: #253C78; margin-top: 0; font-size: 24px;">
+                Hi {{customerName}}, I have a personal message for you!
+              </h2>
+              
+              <p style="color: #333; font-size: 16px; line-height: 1.6; margin-bottom: 30px;">
+                As the founder of HeyZack, I wanted to reach out personally to share something important about your smart home journey. 
+                I've recorded a special message just for you.
+              </p>
+              
+              <!-- HeyGen Video Section -->
+              <div class="video-section">
+                
+                <!-- Video Title -->
+                <h3 style="color: #253C78; font-size: 22px; margin-bottom: 20px;">
+                  🎬 A Personal Message from Gary Abitbol
+                </h3>
+                
+                <!-- Video Container -->
+                <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto; max-width: 500px;">
+                  <tr>
+                    <td style="text-align: center; padding: 0;">
+                      
+                      <!-- Video Link -->
+                      <a href="{{videoUrl}}" target="_blank" style="text-decoration: none; display: block;">
+                        
+                        <!-- Video Thumbnail with Professional Styling -->
+                        <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); border: 4px solid #253C78; position: relative;">
+                          <tr>
+                            <td style="padding: 0; text-align: center; position: relative;">
+                              
+                              <!-- Thumbnail Image -->
+                              <img src="{{thumbnailUrl}}" 
+                                   alt="▶️ Click to watch Gary's personal message for {{customerName}}" 
+                                   width="500" height="280" 
+                                   style="display: block; width: 100%; max-width: 500px; height: auto; border: 0;">
+                              
+                            </td>
+                          </tr>
+                        </table>
+                        
+                      </a>
+                      
+                      <!-- Video Info -->
+                      <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top: 15px;">
+                        <tr>
+                          <td style="text-align: center;">
+                            <p style="color: #666; font-size: 14px; margin: 5px 0;">
+                              🎥 Personal video message • {{videoDuration}} seconds
+                            </p>
+                            <p style="color: #DA3987; font-size: 16px; font-weight: bold; margin: 5px 0;">
+                              ▶️ Click above to watch now
+                            </p>
+                          </td>
+                        </tr>
+                      </table>
+                      
+                    </td>
+                  </tr>
+                </table>
+                
+              </div>
+              
+              <!-- Message Content -->
+              <div style="background-color: #f8f9fa; border-radius: 10px; padding: 25px; margin: 30px 0; border-left: 4px solid #DA3987;">
+                <h4 style="color: #253C78; margin-top: 0; font-size: 18px;">
+                  Why I Created This Personal Message:
+                </h4>
+                <ul style="color: #333; font-size: 16px; line-height: 1.6; padding-left: 20px;">
+                  <li>I want you to know that {{companyName}} is committed to your success</li>
+                  <li>Your smart home project is important to us personally</li>
+                  <li>I believe in the transformative power of home automation</li>
+                  <li>Our team is here to support you every step of the way</li>
+                </ul>
+              </div>
+              
+              <!-- Call to Action -->
+              <table cellpadding="0" cellspacing="0" border="0" style="margin: 40px auto; text-align: center;">
+                <tr>
+                  <td>
+                    <a href="{{videoUrl}}" target="_blank" class="cta-button" style="background-color: #DA3987; color: white; padding: 15px 30px; text-decoration: none; border-radius: 25px; display: inline-block; font-weight: bold; font-size: 18px;">
+                      🎬 Watch My Personal Message
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              
+              <!-- Secondary CTA -->
+              <table cellpadding="0" cellspacing="0" border="0" style="margin: 20px auto; text-align: center;">
+                <tr>
+                  <td>
+                    <a href="mailto:{{supportEmail}}?subject=Ready to Move Forward - {{customerName}}" 
+                       style="background-color: #253C78; color: white; padding: 12px 25px; text-decoration: none; border-radius: 20px; display: inline-block; font-weight: bold; font-size: 16px;">
+                      📧 Reply to This Message
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              
+              <!-- Closing -->
+              <p style="color: #333; font-size: 16px; line-height: 1.6; margin-top: 40px;">
+                Thank you for considering HeyZack for your smart home needs, {{customerName}}. 
+                I'm personally invested in making sure you have an amazing experience with us.
+              </p>
+              
+              <p style="color: #333; font-size: 16px; line-height: 1.6;">
+                Best regards,<br>
+                <strong style="color: #253C78;">Gary Abitbol</strong><br>
+                <em>Founder & CEO, HeyZack Smart Home Solutions</em>
+              </p>
+              
+            </td>
+          </tr>
+          
+          <!-- Footer -->
+          <tr>
+            <td class="footer">
+              <p style="margin: 0 0 10px 0;">
+                <strong>HeyZack Smart Home Solutions</strong>
+              </p>
+              <p style="margin: 0 0 10px 0;">
+                Revolutionizing homes with intelligent automation
+              </p>
+              <p style="margin: 0;">
+                📧 {{supportEmail}} | 🌐 www.heyzack.io
+              </p>
+              
+              <!-- Tech Badge -->
+              <div style="margin-top: 20px; padding: 10px; background-color: #e3f2fd; border-radius: 8px; display: inline-block;">
+                <p style="margin: 0; font-size: 12px; color: #1976d2;">
+                  🤖 This video was generated using HeyGen AI technology<br>
+                  Personalized content powered by artificial intelligence
+                </p>
+              </div>
+            </td>
+          </tr>
+          
+        </table>
+        
+      </td>
+    </tr>
+  </table>
+  
+</body>
+</html>

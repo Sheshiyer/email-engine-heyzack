@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Animation Test for Email</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+    }
+
+    /* ✅ WORKS: Simple pulse animation */
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.6; }
+      100% { opacity: 1; }
+    }
+
+    .pulse-animation {
+      animation: pulse 2s infinite;
+      background-color: #ff6b6b;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+
+    /* ✅ WORKS: Fade in animation */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    .fade-in {
+      animation: fadeIn 3s ease-in;
+      background-color: #4ecdc4;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    /* ✅ WORKS: Scale animation */
+    @keyframes scaleUp {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+
+    .scale-animation {
+      animation: scaleUp 1.5s infinite;
+      background-color: #45b7d1;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    /* ✅ WORKS: Urgent countdown animation */
+    @keyframes urgentPulse {
+      0% {
+        background-color: #ff6b6b;
+        transform: scale(1);
+      }
+      50% {
+        background-color: #ee5a24;
+        transform: scale(1.02);
+      }
+      100% {
+        background-color: #ff6b6b;
+        transform: scale(1);
+      }
+    }
+
+    .urgent-countdown {
+      animation: urgentPulse 1s infinite;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+      font-size: 18px;
+      font-weight: bold;
+      border: 2px solid #c0392b;
+    }
+
+    /* ⚠️ LIMITED: Works in Apple Mail, not Gmail */
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .rotate-animation {
+      animation: rotate 3s linear infinite;
+      display: inline-block;
+      font-size: 24px;
+      margin: 20px;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f5f5f5;
+      color: #333;
+    }
+    
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background-color: #ffffff;
+      padding: 40px;
+      border-radius: 12px;
+    }
+    
+    /* ✅ WORKS: Simple pulse animation */
+    @keyframes pulse {
+      0% { opacity: 1; }
+      50% { opacity: 0.6; }
+      100% { opacity: 1; }
+    }
+    
+    .pulse-animation {
+      animation: pulse 2s infinite;
+      background-color: #ff6b6b;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    
+    /* ✅ WORKS: Fade in animation */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    
+    .fade-in {
+      animation: fadeIn 3s ease-in;
+      background-color: #4ecdc4;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+    }
+    
+    /* ✅ WORKS: Scale animation */
+    @keyframes scaleUp {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.05); }
+      100% { transform: scale(1); }
+    }
+    
+    .scale-animation {
+      animation: scaleUp 1.5s infinite;
+      background-color: #45b7d1;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+    }
+    
+    /* ✅ WORKS: Color change animation */
+    @keyframes colorChange {
+      0% { background-color: #ff6b6b; }
+      25% { background-color: #4ecdc4; }
+      50% { background-color: #45b7d1; }
+      75% { background-color: #96ceb4; }
+      100% { background-color: #ff6b6b; }
+    }
+    
+    .color-animation {
+      animation: colorChange 4s infinite;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+    }
+    
+    /* ⚠️ LIMITED: Rotation (works in some clients) */
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    
+    .rotate-animation {
+      animation: rotate 3s linear infinite;
+      display: inline-block;
+      font-size: 24px;
+      margin: 20px;
+    }
+    
+    /* ❌ DOESN'T WORK: Complex transforms */
+    @keyframes slideIn {
+      from { transform: translateX(-100%); }
+      to { transform: translateX(0); }
+    }
+    
+    .slide-animation {
+      animation: slideIn 2s ease-out;
+      background-color: #feca57;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+    }
+    
+    /* ✅ WORKS: Countdown-style urgency animation */
+    @keyframes urgentPulse {
+      0% { 
+        background-color: #ff6b6b;
+        transform: scale(1);
+      }
+      50% { 
+        background-color: #ee5a24;
+        transform: scale(1.02);
+      }
+      100% { 
+        background-color: #ff6b6b;
+        transform: scale(1);
+      }
+    }
+    
+    .urgent-countdown {
+      animation: urgentPulse 1s infinite;
+      color: white;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+      font-size: 18px;
+      font-weight: bold;
+      border: 2px solid #c0392b;
+    }
+    
+    /* ✅ WORKS: Hover effects (for web preview) */
+    .hover-effect {
+      background-color: #3498db;
+      color: white;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      margin: 20px 0;
+      transition: all 0.3s ease;
+      cursor: pointer;
+    }
+    
+    .hover-effect:hover {
+      background-color: #2980b9;
+      transform: translateY(-2px);
+    }
+    
+    /* Email client compatibility notes */
+    .compatibility-note {
+      background-color: #f8f9fa;
+      border-left: 4px solid #007bff;
+      padding: 15px;
+      margin: 20px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>CSS Animation Test for Email</h1>
+
+    <h2>✅ Works in Most Email Clients:</h2>
+
+    <div class="pulse-animation">
+      🔥 URGENT: This should pulse/fade in and out
+    </div>
+
+    <div class="fade-in">
+      ✨ This should fade in when email loads
+    </div>
+
+    <div class="scale-animation">
+      📈 This should gently grow and shrink
+    </div>
+
+    <h2>🎯 Practical: Urgent Countdown Animation</h2>
+
+    <div class="urgent-countdown">
+      ⏰ OFFER EXPIRES IN 47 HOURS ⏰
+      <br>
+      <small>This animation draws attention!</small>
+    </div>
+
+    <h2>⚠️ Limited Support:</h2>
+
+    <div>
+      <span class="rotate-animation">🔄</span>
+      Rotation (works in Apple Mail, not Gmail)
+    </div>
+
+    <h2>Email Client Support:</h2>
+    <ul>
+      <li><strong>Apple Mail:</strong> ✅ Good animation support</li>
+      <li><strong>Gmail:</strong> ⚠️ Basic animations only (opacity, simple scale)</li>
+      <li><strong>Outlook:</strong> ❌ No animation support</li>
+      <li><strong>Yahoo Mail:</strong> ⚠️ Limited support</li>
+    </ul>
+
+    <h2>Best Practices:</h2>
+    <ul>
+      <li>Use animations as <strong>enhancement</strong>, not core functionality</li>
+      <li>Always provide static fallbacks</li>
+      <li>Keep animations simple (opacity, basic transforms)</li>
+      <li>Test across multiple email clients</li>
+    </ul>
+  </div>
+</body>
+</html>
+  <div class="container">
+    <h1>CSS Animation Test for Email Clients</h1>
+    
+    <div class="compatibility-note">
+      <strong>Note:</strong> CSS animations have limited support in email clients. 
+      This test shows what works and what doesn't.
+    </div>
+    
+    <h2>✅ Animations That Work in Most Email Clients:</h2>
+    
+    <div class="pulse-animation">
+      🔥 URGENT: Pulse Animation - This should pulse/fade in and out
+    </div>
+    
+    <div class="fade-in">
+      ✨ Fade In Animation - This should fade in when email loads
+    </div>
+    
+    <div class="scale-animation">
+      📈 Scale Animation - This should gently grow and shrink
+    </div>
+    
+    <div class="color-animation">
+      🌈 Color Change Animation - This should cycle through colors
+    </div>
+    
+    <h2>⚠️ Limited Support:</h2>
+    
+    <div>
+      <span class="rotate-animation">🔄</span>
+      Rotation - May work in some clients (like Apple Mail)
+    </div>
+    
+    <h2>❌ Usually Doesn't Work:</h2>
+    
+    <div class="slide-animation">
+      ➡️ Slide Animation - Complex transforms often blocked
+    </div>
+    
+    <h2>🎯 Practical Example: Urgent Countdown</h2>
+    
+    <div class="urgent-countdown">
+      ⏰ OFFER EXPIRES IN 47 HOURS 23 MINUTES ⏰
+      <br>
+      <small>This urgent animation draws attention!</small>
+    </div>
+    
+    <h2>🖱️ Hover Effects (Web Only):</h2>
+    
+    <div class="hover-effect">
+      Hover over me (works in web preview, not in email apps)
+    </div>
+    
+    <div class="compatibility-note">
+      <h3>Email Client Support Summary:</h3>
+      <ul>
+        <li><strong>Apple Mail:</strong> ✅ Good animation support</li>
+        <li><strong>Gmail (Web):</strong> ⚠️ Limited support (basic animations only)</li>
+        <li><strong>Gmail (Mobile):</strong> ❌ Very limited</li>
+        <li><strong>Outlook:</strong> ❌ No animation support</li>
+        <li><strong>Yahoo Mail:</strong> ⚠️ Basic animations only</li>
+        <li><strong>Thunderbird:</strong> ✅ Good support</li>
+      </ul>
+    </div>
+    
+    <div class="compatibility-note">
+      <h3>Best Practices:</h3>
+      <ul>
+        <li>Use animations as <strong>enhancement</strong>, not core functionality</li>
+        <li>Always provide static fallbacks</li>
+        <li>Keep animations simple (opacity, basic transforms)</li>
+        <li>Test across multiple email clients</li>
+        <li>Consider using animated GIFs for complex animations</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>

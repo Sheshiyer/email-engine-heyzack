@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Limited Time Offer for Smart Home Partners</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+    
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: #253C78;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+    }
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      padding: 30px 20px;
+      background-color: #ffffff;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+      border-radius: 8px;
+    }
+    .header {
+      text-align: center;
+      padding: 15px 0 25px;
+      border-bottom: 1px solid #f0f0f0;
+      margin-bottom: 25px;
+    }
+    .header img {
+      max-width: 180px;
+      height: auto;
+      filter: drop-shadow(0 2px 3px rgba(0,0,0,0.1));
+    }
+    .hero {
+      text-align: center;
+      padding: 30px 20px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      position: relative;
+    }
+    .hero:after {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 3px;
+      width: 80px;
+      background: linear-gradient(to right, #DA3987, #253C78);
+      border-radius: 3px;
+    }
+    .hero h1 {
+      margin: 0 0 15px;
+      font-size: 32px;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+    }
+    .hero p {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 400;
+      letter-spacing: -0.2px;
+    }
+    .offer-box {
+      background-color: #ffffff;
+      border: 3px solid #DA3987;
+      border-radius: 12px;
+      padding: 30px;
+      text-align: center;
+      margin: 35px 0;
+      box-shadow: 0 10px 20px rgba(218, 57, 135, 0.08);
+      position: relative;
+      overflow: hidden;
+    }
+    .offer-box:before {
+      content: '';
+      position: absolute;
+      top: 0;
+      right: 0;
+      width: 100px;
+      height: 100px;
+      background: linear-gradient(135deg, rgba(218, 57, 135, 0.1) 0%, rgba(255, 255, 255, 0) 70%);
+      border-radius: 0 0 0 100%;
+      z-index: 0;
+    }
+    .offer-box h2 {
+      color: #DA3987;
+      margin-top: 0;
+      font-size: 24px;
+    }
+    .offer-badge {
+      background-color: #DA3987;
+      color: white;
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-weight: bold;
+      display: inline-block;
+      margin-bottom: 15px;
+      font-size: 14px;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      box-shadow: 0 3px 6px rgba(218, 57, 135, 0.2);
+    }
+    .benefits {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      margin: 35px 0;
+      padding: 30px 25px 15px;
+      background-color: #fcfcfc;
+      border-radius: 8px;
+    }
+    .benefit {
+      flex-basis: 48%;
+      margin-bottom: 15px;
+      padding-left: 36px;
+      padding-right: 10px;
+      position: relative;
+      font-weight: 500;
+      line-height: 1.4;
+      box-sizing: border-box;
+    }
+    .benefit:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 2px;
+      color: #DA3987;
+      font-weight: bold;
+      width: 24px;
+      height: 24px;
+      background-color: rgba(218, 57, 135, 0.1);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      margin-right: 12px;
+    }
+    .cta-button {
+      display: inline-block;
+      background-color: #253C78;
+      color: white;
+      text-decoration: none;
+      padding: 18px 40px;
+      border-radius: 40px;
+      font-weight: bold;
+      font-size: 18px;
+      margin: 25px 0;
+      box-shadow: 0 5px 15px rgba(37, 60, 120, 0.3);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+      z-index: 1;
+    }
+    .cta-button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 60, 120, 0.35);
+    }
+    .cta-button:active {
+      transform: translateY(0);
+      box-shadow: 0 5px 10px rgba(37, 60, 120, 0.3);
+    }
+    .footer {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid #e2e8f0;
+      margin-top: 40px;
+      font-size: 13px;
+      color: #2E2D2C;
+    }
+    
+    .social-icons {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+    
+    .social-icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      background-color: #f5f5f5;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.3s ease;
+    }
+    
+    .social-icon:hover {
+      background-color: #e5e5e5;
+    }
+    
+    .social-icon img {
+      width: 16px;
+      height: 16px;
+    }
+    
+    .footer a {
+      color: #253C78;
+      text-decoration: none;
+    }
+    
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .countdown {
+      font-size: 16px;
+      font-weight: bold;
+      color: #253C78;
+      margin: 20px 0;
+    }
+    @media (max-width: 600px) {
+      .benefit {
+        flex-basis: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="https://framerusercontent.com/images/NDClOFAh4EAhCWlznhVatXdccqI.png?scale-down-to=512" alt="Heyzack Logo" style="width: 180px; height: auto;">
+    </div>
+    
+    <div class="hero">
+      <h1 style="color: #253C78;">Exclusive Partner Offer</h1>
+      <p style="color: #253C78;">Transform your business with Heyzack's AI-powered smart home ecosystem</p>
+    </div>
+    
+    <p>Dear Partner,</p>
+    
+    <p>We recognize your expertise in building automation and want to reward your commitment to innovation. That's why we're extending an exclusive opportunity to partner with Heyzack and access our cutting-edge smart home ecosystem.</p>
+    
+    <div class="offer-box">
+      <div class="offer-badge">LIMITED TIME OFFER</div>
+      <h2>FIRST 100 PARTNERS ONLY</h2>
+      <p style="font-size: 20px; color: #253C78;"><strong>10% ADDITIONAL MARGIN</strong> for your entire first year</p>
+      <p>On top of our already industry-leading partner margins</p>
+      <div class="countdown">45 spots remaining — Offer ends July 30, 2025</div>
+    </div>
+    
+    <p>As a valued professional in the automation industry, you already understand the power of integrated smart solutions. Now, combine your expertise with Heyzack's AI-driven ecosystem to:</p>
+    
+    <div class="benefits">
+      <div class="benefit"><strong>35% margins</strong> with just €10k initial inventory commitment</div>
+      <div class="benefit">5-minute integration with <strong>all major systems</strong> via our unified API</div>
+      <div class="benefit">Free <strong>certification program</strong> that boosts client closing rates by 27%</div>
+      <div class="benefit">Premium features that earn you <strong>€1,200+ extra</strong> per project</div>
+    </div>
+    
+    <p style="text-align: center; font-weight: bold; color: #253C78;">Unlike traditional partnerships, Heyzack offers an always-in-stock guarantee and no-cost video support that keeps your projects moving forward.</p>
+
+    <!-- Founder Video Section - Email-Safe Table Layout -->
+    <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin: 40px 0;">
+      <tr>
+        <td style="text-align: center; padding: 30px; background-color: #f8f9fa; border-radius: 12px; border: 2px solid #DA3987;">
+
+          <!-- Section Title -->
+          <h2 style="color: #253C78; margin: 0 0 25px 0; font-size: 24px; font-family: 'Inter', Arial, sans-serif;">
+            🎬 A Personal Message from Gary Abitbol
+          </h2>
+
+          <!-- HeyGen Founder Video Container -->
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto; max-width: 500px;">
+            <tr>
+              <td style="text-align: center; padding: 0;">
+
+                <!-- HeyGen Video Link -->
+                <a href="{{videoUrl}}" target="_blank" style="text-decoration: none; display: block;">
+
+                  <!-- Professional Video Thumbnail -->
+                  <table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2); max-width: 500px; margin: 0 auto; border: 4px solid #253C78;">
+                    <tr>
+                      <td style="padding: 0; text-align: center; position: relative;">
+
+                        <!-- HeyGen Video Thumbnail -->
+                        <img src="{{thumbnailUrl}}"
+                             alt="▶️ Click to watch Gary's personal message about smart home partnerships"
+                             width="500" height="280"
+                             style="display: block; width: 100%; max-width: 500px; height: auto; border: 0;">
+
+                      </td>
+                    </tr>
+                  </table>
+
+                </a>
+
+                <!-- Video Info and Badges -->
+                <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top: 15px; max-width: 500px; margin-left: auto; margin-right: auto;">
+                  <tr>
+                    <td style="text-align: center; padding: 10px 0;">
+                      <p style="color: #666; font-size: 14px; margin: 5px 0; font-family: Arial, sans-serif;">
+                        🎥 Personal message from founder • {{videoDuration}} seconds
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="text-align: center; padding: 0;">
+                      <table cellpadding="0" cellspacing="0" border="0" style="margin: 0 auto;">
+                        <tr>
+                          <td style="padding: 0 10px;">
+                            <!-- For Partners Badge -->
+                            <div style="display: inline-block; background-color: #DA3987; color: white; padding: 8px 16px; border-radius: 20px; font-size: 12px; font-weight: bold; font-family: Arial, sans-serif; text-transform: uppercase; letter-spacing: 0.5px;">
+                              FOR PARTNERS
+                            </div>
+                          </td>
+                          <td style="padding: 0 10px;">
+                            <!-- HeyGen AI Badge -->
+                            <div style="display: inline-block; background-color: #4CAF50; color: white; padding: 8px 16px; border-radius: 20px; font-size: 12px; font-weight: bold; font-family: Arial, sans-serif; letter-spacing: 0.5px;">
+                              🤖 AI Generated
+                            </div>
+                          </td>
+                        </tr>
+                      </table>
+                    </td>
+                  </tr>
+                </table>
+
+              </td>
+            </tr>
+          </table>
+
+          <!-- Description Text -->
+          <p style="margin: 25px 0 20px 0; font-size: 16px; color: #666; font-style: italic; line-height: 1.5; font-family: Arial, sans-serif;">
+            Gary personally explains our exclusive smart home integration opportunity and how our partnership program will transform your business
+          </p>
+
+          <!-- Fallback Link Section -->
+          <table width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top: 20px; background-color: white; border-radius: 8px; border: 1px solid #e0e0e0;">
+            <tr>
+              <td style="padding: 15px; text-align: center;">
+                <p style="font-size: 14px; margin: 0 0 10px 0; color: #253C78; font-weight: 600; font-family: Arial, sans-serif;">
+                  📱 Can't see the video?
+                </p>
+                <a href="https://youtube.com/shorts/Z5GWXXvzTdg?feature=share" target="_blank"
+                   style="color: #DA3987; font-weight: 600; text-decoration: none; display: inline-block; padding: 10px 20px; background-color: #f8f9fa; border: 2px solid #DA3987; border-radius: 25px; font-size: 14px; font-family: Arial, sans-serif;">
+                  🎬 Watch on YouTube →
+                </a>
+              </td>
+            </tr>
+          </table>
+
+        </td>
+      </tr>
+    </table>
+
+    <div style="text-align: center; margin: 40px 0;">
+      <a href="https://www.heyzack.com/partners" class="cta-button">CLAIM YOUR 10% BONUS NOW</a>
+      <p style="font-size: 14px; margin-top: 12px; color: #253C78;">Secure your spot before all 100 positions are filled</p>
+      <div style="margin-top: 20px; font-size: 13px; color: #555;">No credit card required • Get started in minutes • Cancel anytime</div>
+    </div>
+    
+    <p style="margin-top: 30px;">Have questions? Our dedicated partner team is ready to assist. <a href="mailto:partners@heyzack.com" style="color: #DA3987; font-weight: 500; text-decoration: none;">Reply directly to this email</a> or call us at <strong>+1-555-123-4567</strong>.</p>
+    
+    <p style="margin-top: 30px;">To your success,</p>
+    <p><strong>The Heyzack Partner Team</strong></p>
+    
+    <div class="footer">
+      <div class="social-icons">
+        <a href="https://linkedin.com/company/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+        <a href="https://twitter.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://www.instagram.com/heyzack.ai/" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"></a>
+        <a href="https://youtube.com/heyzack" class="social-icon"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt="YouTube"></a>
+      </div>
+      <p style="margin-bottom: 5px;">© 2025 AX Tech. All rights reserved.</p>
+      <p style="margin-bottom: 15px;">You're receiving this email because you're a registered home automation professional.</p>
+      <p><a href="#">Unsubscribe</a> | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+  </div>
+</body>
+</html>
